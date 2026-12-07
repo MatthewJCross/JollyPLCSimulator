@@ -1,0 +1,4 @@
+<Solution>
+    <Project Path="JollyPLCRuntime/JollyPLCRuntime.csproj"/>
+    <Project Path="JollyPLCSimulator/JollyPLCSimulator.csproj"/>
+</Solution>
